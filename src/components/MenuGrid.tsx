@@ -1,5 +1,6 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { useCart } from '../context/CartContext';
 
 const menuCategories = [
   { id: 'all', name: 'All Menu' },
@@ -8,7 +9,7 @@ const menuCategories = [
   { id: 'puff', name: 'Puff & Tart' },
 ];
 
-const menuItemsData = {
+const initialMenuData = {
   signature: [
     {
       id: 1,
@@ -147,6 +148,18 @@ const menuItemsData = {
 
 export default function MenuGrid() {
   const [activeCategory, setActiveCategory] = useState('all');
+  const [menuItemsData, setMenuItemsData] = useState(initialMenuData);
+  const { addToCart } = useCart();
+
+  useEffect(() => {
+    fetch('/api/menu')
+      .then(res => {
+        if (res.ok) return res.json();
+        throw new Error('Failed to fetch menu');
+      })
+      .then(data => setMenuItemsData(data))
+      .catch(err => console.error('Using initial menu data:', err));
+  }, []);
 
   const getDisplayItems = () => {
     if (activeCategory === 'all') {
@@ -208,6 +221,9 @@ export default function MenuGrid() {
                     alt={item.name}
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                    onError={(e) => {
+                      e.currentTarget.src = "https://picsum.photos/seed/food/800/600";
+                    }}
                   />
                   {item.popular && (
                     <div className="absolute top-4 right-4 bg-amber-400 text-red-900 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">
@@ -215,7 +231,18 @@ export default function MenuGrid() {
                     </div>
                   )}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                    <button className="w-full bg-white text-red-900 font-medium py-3 rounded-xl hover:bg-amber-50 transition-colors">
+                    <button 
+                      onClick={() => {
+                        addToCart({
+                          id: item.id,
+                          name: item.name,
+                          price: item.price,
+                          image: item.image
+                        });
+                        alert('Added to cart!');
+                      }}
+                      className="w-full bg-white text-red-900 font-medium py-3 rounded-xl hover:bg-amber-50 transition-colors"
+                    >
                       Add to Order
                     </button>
                   </div>

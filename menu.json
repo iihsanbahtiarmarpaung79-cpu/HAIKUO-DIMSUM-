@@ -1,0 +1,136 @@
+{
+  "signature": [
+    {
+      "id": 1,
+      "name": "Siomay Udang",
+      "description": "Steamed shrimp dumplings topped with tobiko.",
+      "price": "28k",
+      "image": "/images/menu-1.png",
+      "popular": true
+    },
+    {
+      "id": 2,
+      "name": "Hakau",
+      "description": "Crystal shrimp dumplings with translucent skin.",
+      "price": "30k",
+      "image": "/images/menu-2.png",
+      "popular": true
+    },
+    {
+      "id": 3,
+      "name": "Lumpia Kulit Tahu",
+      "description": "Fried beancurd skin rolls filled with savory shrimp.",
+      "price": "26k",
+      "image": "/images/menu-3.png",
+      "popular": false
+    },
+    {
+      "id": 4,
+      "name": "Bakpao Telur Asin",
+      "description": "Steamed buns with flowing salted egg yolk custard.",
+      "price": "25k",
+      "image": "/images/menu-4.png",
+      "popular": true
+    },
+    {
+      "id": 5,
+      "name": "Ceker Ayam",
+      "description": "Braised chicken feet in savory black bean sauce.",
+      "price": "24k",
+      "image": "/images/menu-5.png",
+      "popular": false
+    },
+    {
+      "id": 6,
+      "name": "Bubur Ayam Phitan",
+      "description": "Silky porridge with century egg and shredded chicken.",
+      "price": "32k",
+      "image": "/images/menu-6.png",
+      "popular": false
+    }
+  ],
+  "lobak": [
+    {
+      "id": 7,
+      "name": "Lobak Goreng XO Telur",
+      "description": "Fried radish cake with XO sauce and egg.",
+      "price": "22k",
+      "image": "/images/menu-7.png",
+      "popular": true
+    },
+    {
+      "id": 8,
+      "name": "Lobak Goreng XO Seafood",
+      "description": "Fried radish cake with XO sauce and seafood.",
+      "price": "25k",
+      "image": "/images/menu-8.png",
+      "popular": false
+    },
+    {
+      "id": 9,
+      "name": "Lobak Goreng Biasa",
+      "description": "Classic fried radish cake.",
+      "price": "17k",
+      "image": "/images/menu-9.png",
+      "popular": false
+    },
+    {
+      "id": 10,
+      "name": "Lobak Keladi Panggang",
+      "description": "Roasted radish and yam cake.",
+      "price": "17k",
+      "image": "/images/menu-10.png",
+      "popular": false
+    },
+    {
+      "id": 11,
+      "name": "Keladi Ukok",
+      "description": "Savory yam cake delicacy.",
+      "price": "22k",
+      "image": "/images/menu-11.png",
+      "popular": true
+    },
+    {
+      "id": 12,
+      "name": "Irisan Keladi Goreng Wangi",
+      "description": "Fragrant fried yam slices.",
+      "price": "17k",
+      "image": "/images/menu-12.png",
+      "popular": false
+    }
+  ],
+  "puff": [
+    {
+      "id": 13,
+      "name": "Pastel Ayam Merah",
+      "description": "Pastry filled with savory red chicken.",
+      "price": "25k",
+      "image": "/images/menu-13.png",
+      "popular": true
+    },
+    {
+      "id": 14,
+      "name": "Curry Puff Ayam Lada Hitam",
+      "description": "Black pepper chicken curry puff.",
+      "price": "15k",
+      "image": "/images/menu-14.png",
+      "popular": false
+    },
+    {
+      "id": 15,
+      "name": "Curry Puff Ayam",
+      "description": "Classic chicken curry puff.",
+      "price": "15k",
+      "image": "/images/menu-15.png",
+      "popular": true
+    },
+    {
+      "id": 16,
+      "name": "Curry Puff Sayur",
+      "description": "Vegetable curry puff.",
+      "price": "17k",
+      "image": "/images/menu-16.png",
+      "popular": false
+    }
+  ]
+}

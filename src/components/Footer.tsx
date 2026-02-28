@@ -1,4 +1,5 @@
 import { MapPin, Phone, Mail, Instagram, Facebook } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export default function Footer() {
   return (
@@ -35,6 +36,7 @@ export default function Footer() {
             <li><a href="#menu" className="hover:text-amber-500 transition-colors">Our Menu</a></li>
             <li><a href="#about" className="hover:text-amber-500 transition-colors">About Us</a></li>
             <li><a href="#location" className="hover:text-amber-500 transition-colors">Reservations</a></li>
+            <li><Link to="/admin/login" className="hover:text-amber-500 transition-colors">Admin Login</Link></li>
           </ul>
         </div>
 
